@@ -1,2 +1,2 @@
 Bem vindo ao SGE WIKI
-![](https://drive.google.com/open?id=1c2i2GZVSZiqqZ0_dfiU79snifeP27thj)
+![](https://lh6.googleusercontent.com/JtQ148evMxJQOUCcSE8v7u9Mh_zUZ_5KeXM96q6s9CkXIlfuMHdMKKGIAsSgewSePa6BoJucuwkI-FL5O6Ps=w1920-h968)
